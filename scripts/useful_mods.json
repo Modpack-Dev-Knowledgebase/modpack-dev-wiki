@@ -1638,26 +1638,6 @@
             ]
         },
         {
-            "display_name": "Mixin Helper",
-            "link": {
-                "curseforge": "https://www.curseforge.com/minecraft/mc-mods/mixin-helper",
-                "modrinth": "https://modrinth.com/mod/mixin-helper"
-            },
-            "description": "Utility mod for modpack developers that provides complete control over mixin behavior",
-            "categories": [
-                "utility"
-            ],
-            "versions": [
-                "1.20.1",
-                "1.21.1"
-            ],
-            "loaders": [
-                "fabric",
-                "forge",
-                "neoforge"
-            ]
-        },
-        {
             "display_name": "RunicLib",
             "link": {
                 "curseforge": "https://www.curseforge.com/minecraft/mc-mods/runiclib",
