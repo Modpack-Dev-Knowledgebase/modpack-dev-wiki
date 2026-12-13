@@ -1794,6 +1794,49 @@
                 "forge",
                 "neoforge"
             ]
+        },
+        {
+            "display_name": "Experience Obliterator",
+            "link": {
+                "curseforge": "https://www.curseforge.com/minecraft/mc-mods/experience-obliterator",
+                "modrinth": "https://modrinth.com/mod/experience-obliterator"
+            },
+            "description": "A mod that thoroughly removes experience from your game!",
+            "categories": [
+                "utility"
+            ],
+            "versions": [
+                "1.20.1",
+                "1.21.1",
+                "26.1.2"
+            ],
+            "loaders": [
+                "fabric",
+                "forge",
+                "neoforge"
+            ]
+        },
+        {
+            "display_name": "Reliable Advancements",
+            "link": {
+                "curseforge": "https://www.curseforge.com/minecraft/mc-mods/reliable-advancements",
+                "modrinth": "https://modrinth.com/mod/reliable-advancements"
+            },
+            "description": "In-game advancement editing and improvements to the advancement screen",
+            "categories": [
+                "documentation",
+                "utility"
+            ],
+            "versions": [
+                "1.20.1",
+                "1.21.1",
+                "26.1.2"
+            ],
+            "loaders": [
+                "fabric",
+                "forge",
+                "neoforge"
+            ]
         }
     ]
 }
