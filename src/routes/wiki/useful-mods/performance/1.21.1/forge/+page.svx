@@ -33,7 +33,7 @@ These mods directly improve modpack performance through code optimizations.
 | Ferritecore* | [CF](https://www.curseforge.com/minecraft/mc-mods/ferritecore) / [MR](https://modrinth.com/mod/ferrite-core) | Memory usage optimizations | - |
 | Flerovium | [CF](https://www.curseforge.com/minecraft/mc-mods/flerovium) / [MR](https://modrinth.com/mod/flerovium) | Greatly improve your fps with virtually no side-effects on graphics quality | - |
 | Gnetum | [CF](https://www.curseforge.com/minecraft/mc-mods/gnetum) / [MR](https://modrinth.com/mod/gnetum) | Distribute HUD updates over multiple frames to improve performance | - |
-| ImmediatelyFast | [CF](https://www.curseforge.com/minecraft/mc-mods/immediatelyfast) / [MR](https://modrinth.com/mod/immediatelyfast) | Speed up immediate mode rendering in Minecraft | - |
+| ImmediatelyFast** | [CF](https://www.curseforge.com/minecraft/mc-mods/immediatelyfast) / [MR](https://modrinth.com/mod/immediatelyfast) | Speed up immediate mode rendering in Minecraft | - |
 | Ixeris | [CF](https://www.curseforge.com/minecraft/mc-mods/ixeris) / [MR](https://modrinth.com/mod/ixeris) | Buffered raw input and threaded event polling | - |
 | ModernFix* | [CF](https://www.curseforge.com/minecraft/mc-mods/modernfix) / [MR](https://modrinth.com/mod/modernfix) | All-in-one mod that improves performance, reduces memory usage, and fixes many bugs | - |
 | Particle Core | [CF](https://www.curseforge.com/minecraft/mc-mods/particle-core) / [MR](https://modrinth.com/mod/particle-core) | Particle optimizations | - |

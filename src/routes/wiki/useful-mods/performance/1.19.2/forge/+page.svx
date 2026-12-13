@@ -32,7 +32,7 @@ These mods directly improve modpack performance through code optimizations.
 | FastFurnace | [CF](https://www.curseforge.com/minecraft/mc-mods/fastfurnace) | A performance upgrade for the furnace | - |
 | FastSuite | [CF](https://www.curseforge.com/minecraft/mc-mods/fastsuite) | A performance upgrade for the JSON recipe system | [Recipe Essentials](https://moddex.gg/mod/recipe-essentials-forge-fabric) |
 | Ferritecore* | [CF](https://www.curseforge.com/minecraft/mc-mods/ferritecore) / [MR](https://modrinth.com/mod/ferrite-core) | Memory usage optimizations | - |
-| ImmediatelyFast | [CF](https://www.curseforge.com/minecraft/mc-mods/immediatelyfast) / [MR](https://modrinth.com/mod/immediatelyfast) | Speed up immediate mode rendering in Minecraft | - |
+| ImmediatelyFast** | [CF](https://www.curseforge.com/minecraft/mc-mods/immediatelyfast) / [MR](https://modrinth.com/mod/immediatelyfast) | Speed up immediate mode rendering in Minecraft | - |
 | Ixeris | [CF](https://www.curseforge.com/minecraft/mc-mods/ixeris) / [MR](https://modrinth.com/mod/ixeris) | Buffered raw input and threaded event polling | - |
 | ModernFix* | [CF](https://www.curseforge.com/minecraft/mc-mods/modernfix) / [MR](https://modrinth.com/mod/modernfix) | All-in-one mod that improves performance, reduces memory usage, and fixes many bugs | - |
 | Quick Pack | [CF](https://www.curseforge.com/minecraft/mc-mods/quick-pack) / [MR](https://modrinth.com/mod/quick-pack) | Improves datapack / resourcepack zip file loading times | - |
